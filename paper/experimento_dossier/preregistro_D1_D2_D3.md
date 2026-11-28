@@ -213,3 +213,35 @@ Lealtad del recuerdo PNV en D1r: 174/176 (**98,9 %**).
 - **Hs** si lealtad recuerdo PNV en D1b **≤ 70 %** (cerca del 57 % de R4b) o Stuart-Maxwell D1b vs R4b **p ≥ 0,05**.
 - Entre 70 y 90 % → **mixto**: las dos cosas contribuyen.
 - Referencia de ruido con dossier (D1–D1r): 96,1 %. Una estabilidad D1b–D1 < 94 % indica que el contenido cambia la respuesta más allá del azar.
+
+### Resultado de D1b (escrito después de ver los datos)
+
+**Fichero:** `encuesta_2026-11-11_094651.json` (10:46 en Madrid). Tanda válida: definición idéntica a R4b, SHA-256 `f3c6438c…`, 1.000/1.000, 0 errores, 0 vacías.
+
+| Opción | R4b | D1 | D1r | **D1b** |
+|---|--:|--:|--:|--:|
+| PNV/EAJ | 10,7 | 18,0 | 17,5 | **17,1** |
+| EH Bildu | 19,3 | 17,5 | 17,4 | **18,2** |
+| PSE | 6,5 | 6,1 | 5,9 | **5,9** |
+| PP | 4,7 | 2,6 | 2,7 | **2,9** |
+| Elkarrekin Podemos | 1,9 | 2,9 | 3,3 | **3,5** |
+| Sumar + VOX | 0,1 | 0,5 | 0,5 | **0,5** |
+| Indeciso | 34,0 | 34,5 | 35,5 | **34,0** |
+| No votaré | 22,8 | 17,9 | 17,2 | **17,9** |
+
+| Par | Estabilidad | Kappa | Stuart-Maxwell |
+|---|--:|--:|--:|
+| R4b → D1b | 82,5 % | 0,777 | χ²=112,0, gl 7, p<0,001 |
+| D1 → D1b | 92,6 % | 0,905 | χ²=22,0, gl 6, p=0,001 |
+| D1r → D1b | 92,1 % | 0,899 | χ²=9,5, gl 6, p=0,15 |
+| *(ruido: D1 → D1r)* | *96,1 %* | *0,950* | *p=0,086* |
+
+**Lealtad por recuerdo (R4b → D1 → D1b):** PNV 57 → 100 → **97,2 %** (171/176) · Elkarrekin Podemos 53 → 81 → **97,2 %** (35/36) · Vox: PP → VOX → **VOX** (4/4) · EH Bildu, PSE-EE, PP: 98-100 % en las tres.
+
+**Predicciones:** lealtad PNV 97,2 (90–100 ✓) · lealtad Podemos 97,2 (65–95 ✗, por encima) · PNV 17,1 (15,5–19,5 ✓) · Indeciso 34,0 (31–39 ✓) · No votaré 17,9 (15,5–22 ✓) · D1b–D1 92,6 ≥ 90 ✓ · D1b–R4b 82,5 ≤ 85 ✓. **6 de 7.**
+
+**Regla de decisión:** lealtad PNV ≥ 90 % y Stuart-Maxwell D1b vs R4b p<0,01 → **se confirma Hp (encaje con el perfil); se descarta Hs (saliencia).**
+
+**Lectura.** Dos dossieres muy distintos (encuestas y candidatos con 55 menciones a partidos frente a programático sin cifras ni nombres con unas 20) producen **el mismo efecto agregado**: PNV ~17-18 %, No votaré ~17-18 %, lealtad casi total al voto del perfil. El contenido apenas importa: D1b difiere de D1 algo más que el ruido (92,6 % frente a 96,1 %; p=0,001), pero no de D1r (p=0,15), y las diferencias no cambian ningún marginal más de 1 p.p. **Cualquier texto electoral delante de la pregunta hace que la Persona copie su voto de autonómicas 2024.** El dossier no funciona como información, sino como activador del atributo del perfil. Frente al GV, D1b empeora igual que D1 (DAM 7,8 frente a 5,9 en R4b).
+
+**Implicación para D2 y D3:** al ser acumulativos sobre D1, lo previsible es la misma alineación; sus diferencias con D1 serán difíciles de distinguir del ruido (~96 %). Valorar si mantenerlos tal cual o rediseñarlos.
